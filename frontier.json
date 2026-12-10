@@ -1,0 +1,15 @@
+{
+  "slug": "technosignatures",
+  "nodeId": "technosignatures",
+  "title": "Search for Technosignatures",
+  "shortLabel": "Technosignatures",
+  "question": "Which astronomical anomalies in public radio, optical, and infrared surveys survive RFI and astrophysical vetting?",
+  "tags": [
+    "astrobiology",
+    "astronomy",
+    "astrophysics",
+    "seti"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-technosignatures",
+  "benchmarkToolsSha": null
+}
