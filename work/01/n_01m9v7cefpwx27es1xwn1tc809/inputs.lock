@@ -1,0 +1,14 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.westmarch.org/shards/technosignatures/breakthrough-listen-targets-2026-12-09.ndjson",
+    "sha256": "ca46c1dfd41ffbe44e275872558762b56d73702df6cc78aab40be38e951cdba2",
+    "fetchReceiptId": "e1b6893744007dd52ad4dc6aacfdad00e5b7dc75286dfede11d81e8809739a5a"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v40.csv.gz",
+    "sha256": "8e3ff9e67445e558a759b117910850cff1b1d4d492f45f715c2ee2db3d869bac",
+    "fetchReceiptId": "ed2f6de2733f24638c0c216d4617a0ca3548f812aff2354fbef98af3f97d2183"
+  }
+]
