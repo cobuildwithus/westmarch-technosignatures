@@ -1,0 +1,4 @@
+The frontier describes 12,086 Breakthrough Listen targets. No prior measurements were available here.
+Before inspecting rows, I predict that more distinct valid sky positions have another position within 30 arcseconds than the mean for four controls displaced by 10 arcminutes north, south, east and west. Equality or fewer fails the prediction. Collapse identical coordinates first and exclude missing or invalid positions. Also report 10 and 60 arcseconds and vary the control displacement to 5 and 20 arcminutes. This measures angular crowding only.
+Restrict to exact HIP followed by optional underscore and digits, using Hipparcos main catalogue coordinates because the shard has labels alone. Report unmatched IDs and out-of-scope labels separately.
+Direct Hipparcos downloads failed. Use HYG v4.0 positions for unique HIP matches instead. Exclude ambiguous IDs.

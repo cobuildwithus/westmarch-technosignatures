@@ -1,0 +1,25 @@
+{
+  "id": "n_01m9v7cefpwx27es1xwn1tc809",
+  "parent": "technosignatures",
+  "kind": "result",
+  "title": "29 pairs of Breakthrough Listen targets lie within 30 arcseconds",
+  "targets": [
+    "uri:survey:breakthrough-listen-targets-2026-12-09"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "claimedState": "supported",
+  "artifactMeta": {
+    "handoff": {
+      "target": "uri:hip:102531",
+      "cheapestTest": "Use pairs.csv to match HIP 102531 and HIP 102532 to logged Breakthrough Listen beam centers and frequency-dependent half-power radii.",
+      "killCondition": "Reject shared coverage if complete pointing records show no scan with both stars inside the half-power radius.",
+      "status": "ready"
+    }
+  }
+}
